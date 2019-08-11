@@ -1,1 +1,5 @@
-Welcome to the carpi wiki!
+Hello, and welcome to the CarPi wiki!
+
+This wiki is for developers. Looking for user information? Head to Read The Docs!
+
+
